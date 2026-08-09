@@ -1,5 +1,5 @@
 function [fontName, fontRole] = selectChinesePaperFont()
-%SELECTCHINESEPAPERFONT Require SimSun, otherwise Microsoft YaHei.
+%SELECTCHINESEPAPERFONT Require SimSun, Microsoft YaHei, or SimHei.
 
 fonts = listfonts;
 if ischar(fonts)
@@ -31,6 +31,20 @@ if ~isempty(index)
     fontRole = 'Microsoft YaHei';
     return;
 end
+index = find(strcmpi(fonts, 'SimHei'), 1, 'first');
+if ~isempty(index)
+    fontName = fonts{index};
+    fontRole = 'SimHei';
+    return;
+end
+simheiLocalized = char([40657 20307]);
+index = find(strcmpi(fonts, simheiLocalized), 1, 'first');
+if ~isempty(index)
+    fontName = fonts{index};
+    fontRole = 'SimHei';
+    return;
+end
 error('selectChinesePaperFont:NoChineseFont', ...
-    'Neither SimSun nor Microsoft YaHei is available; Chinese figures are blocked.');
+    ['SimSun, Microsoft YaHei, and SimHei are unavailable; ' ...
+    'Chinese figures are blocked.']);
 end

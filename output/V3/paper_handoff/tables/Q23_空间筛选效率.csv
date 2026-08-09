@@ -1,0 +1,8 @@
+Metric,Mean
+PieceCount,1236.6746
+TotalPairs,764239.4764
+AABBCandidates,18895.017
+AxisCandidates,642.1576
+GJKCalls,642.1576
+TrueEdges,633.6864
+TotalTime,1.50412182688
