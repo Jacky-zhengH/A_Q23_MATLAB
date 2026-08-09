@@ -1,0 +1,13 @@
+Metric,Mean,Median,P95,Maximum
+PieceCount,2.5,2.5,3.85,4
+TotalPairs,2.5,2.5,3.85,4
+AABBCandidates,2.5,2.5,3.85,4
+AxisCandidates,2.5,2.5,3.85,4
+GJKCalls,2.5,2.5,3.85,4
+TrueEdges,2.5,2.5,3.85,4
+TimeWrap,2.5,2.5,3.85,4
+TimeSAP,2.5,2.5,3.85,4
+TimeAxis,2.5,2.5,3.85,4
+TimeGJK,2.5,2.5,3.85,4
+TimeDSU,2.5,2.5,3.85,4
+TotalTime,2.5,2.5,3.85,4

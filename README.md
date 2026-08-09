@@ -203,3 +203,23 @@ run_q23_v1();      % 完整V1流程
 ```
 
 计算和绘图均串行。绘图为独立的轻量不可见 2D figure；单张图失败会记录在 `output/V1/logs/figure_generation.log`，不改变已完成的核心计算和 CSV。
+
+## V2 正式Monte Carlo
+
+V2 位于分支 `q23-v2-formal-3000`，冻结 V1 的随机模型、边界处理、Piece 级连接规则、31.8 nm AABB、61.8 nm 轴距阈值、1.8 nm GJK判据、`1e-8 nm` GJK容差、ActivationCount、Union-Find 与 Wilson 公式。
+
+正式配置为 3000 个串行 Trial，`Nmax=707`，种子为 `30260809+TrialIndex`。每25个 Trial 采用临时文件—主文件—备份文件方式保存 `-v7` checkpoint，每100个 Trial 保存CSV快照；重新调用计算入口会跳过已完成 Trial。单 Trial 普通异常只允许同种子立即重试一次，第二次失败即停止。GJK不收敛不会被擅自判为接触或不接触，而会保存固定种子的Piece诊断文件并停止。
+
+Formal Gate 包括 V1 全回归、8个人工筛选边界案例、5个有限 `Nc` 临界密度 Fast-vs-Brute 案例和1个满规模707根案例。Expanded AABB及61.8 nm轴距剪枝在理论上为保守必要条件，不会主动删除满足真实接触条件的候选；此外通过人工边界案例、随机小规模样本、临界区样本和满规模样本，验证快速实现得到的物理边集合与暴力参考实现一致。
+
+计算与绘图严格分离：
+
+```matlab
+cd('D:\HSMC2026\A_Q23_MATLAB');
+setup_project();
+run_q23_v2_validation(); % 只执行正式Hard Gate
+run_q23_v2_compute();    % Gate + checkpoint/resume + 3000 Trials，无图形
+run_q23_v2_figures();    % 仅在3000/3000完成后读取MAT绘图
+```
+
+正式结果写入 `output/V2/`。Q2 输出四档概率和Wilson 95%区间；Q3输出离散 `n90`、完整精度与题目两位格式的体积分数，以及固定独立种子的2000次Bootstrap百分位区间。Bootstrap保留 `Inf` 并报告finite rate，不使用连续插值伪造离散根数之外的物理精度。

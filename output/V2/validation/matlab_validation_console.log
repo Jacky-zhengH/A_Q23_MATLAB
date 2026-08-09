@@ -1,0 +1,81 @@
+ 
+要开始，请键入以下项之一: helpwin、helpdesk 或 demo。
+有关产品信息，请访问 www.mathworks.com。
+ 
+--- Counts ---
+Q2 counts actual=[354 424 495 707] expected=[354 424 495 707] PASS=1
+--- IsotropicDirection ---
+Direction mean=[-0.00106558 0.0020385 5.87427e-05]
+Direction E[u^2]=[0.332641 0.334961 0.332398]
+Direction max norm error=2.22045e-16 PASS=1
+--- Boundary ---
+1-Piece sequence=NONE inside=1 length=5000 PASS=1
+2-Piece sequence=X inside=1 length=5000 PASS=1
+3-Piece sequence=X>Z inside=1 length=5000 PASS=1
+4-Piece sequence=X>Y>Z inside=1 length=5000 PASS=1
+Simultaneous XY sequence=XY_SIMULTANEOUS PASS=1
+Simultaneous XYZ sequence=XYZ_SIMULTANEOUS PASS=1
+--- SegmentDistance ---
+Segment case=1 d=0 expected=0 PASS=1
+Segment case=2 d=3 expected=3 PASS=1
+Segment case=3 d=2.2360679775 expected=2.2360679775 PASS=1
+Segment case=4 d=2.82842712475 expected=2.82842712475 PASS=1
+Segment case=5 d=0 expected=0 PASS=1
+--- GJK ---
+GJK side-side d=1 expected=1 iter=1 PASS=1
+GJK flat-end d=50 expected=50 iter=1 PASS=1
+GJK intersection d=0 expected=0 iter=2 PASS=1
+GJK crossing d=0 expected=0 iter=2 PASS=1
+GJK symmetry dAB=1 dBA=1 PASS=1
+GJK fixed near-contact d=0.896824227094 expected=0.896824227094 iter=10 converged=1 PASS=1
+--- IncrementalDSU ---
+Incremental DSU Nc=4 expected=4 PASS=1
+No hidden same-medium connection Nc=Inf PASS=1
+--- NestedMonotonicity ---
+Nested Y354<=Y424<=Y495<=Y707 PASS=1
+--- Wilson ---
+Wilson K=50 N=100 [0.4038298286 0.5961701714] PASS=1
+--- Reproducibility ---
+Reproducibility seed=21160810 pieces=145 edges=5 Nc=Inf PASS=1
+--- SpatialFastVsBrute ---
+Spatial sample=01 media=47 pieces=85 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=02 media=64 pieces=109 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=03 media=30 pieces=49 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=04 media=47 pieces=78 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=05 media=64 pieces=106 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=06 media=30 pieces=58 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=07 media=47 pieces=80 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=08 media=64 pieces=102 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=09 media=30 pieces=53 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=10 media=47 pieces=85 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=11 media=64 pieces=109 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=12 media=30 pieces=60 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=13 media=47 pieces=85 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=14 media=64 pieces=115 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=15 media=30 pieces=54 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=16 media=47 pieces=79 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=17 media=64 pieces=115 edges=6 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=18 media=30 pieces=50 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=19 media=47 pieces=86 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=20 media=64 pieces=113 edges=9 missing=0 extra=0 NcMatch=1 PASS=1
+Q23 ALL TESTS PASSED=1
+SAP EDGE CASE 1 X_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 2 Y_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 3 Z_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 4 AXIS_61P8 fast=1 brute=1 expected=1 PASS=1
+SAP EDGE CASE 5 CYLINDER_GAP_1P8 fast=1 brute=1 expected=1 PASS=1
+SAP EDGE CASE 6 AABB_OVERLAP_NO_CONTACT fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 7 CAPSULE_FLAT_END_FALSE_POSITIVE fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 8 SLANTED_AABB_OVERLAP fast=0 brute=0 expected=0 PASS=1
+Bootstrap deterministic=1 retainedInf=1 finiteRate=0.530000 PASS=1
+RESUME checkpoint=D:\HSMC2026\A_Q23_MATLAB\output\V2\validation\formal_resume_smoke\checkpoints\formal_checkpoint.mat completed=2/4
+Trial 3/4 Completed=3 Elapsed=1.596 MeanTrialTime=0.532004 ETA=0.532 FiniteNcCount=1 K354=0 K424=0 K495=0 K707=1
+Trial 4/4 Completed=4 Elapsed=3.205 MeanTrialTime=0.801356 ETA=0.000 FiniteNcCount=2 K354=0 K424=0 K495=0 K707=2
+Formal IO smoke resumed=1 primary=1 backup=1 csv=1 skipResume=1 bootstrapFiniteRate=0.200000 PASS=1
+CRITICAL_500 seed=20260832 media=500 pieces=882 edges=318 missing=0 extra=0 NcFast=432 NcBrute=432 Fast=0.723s Brute=9.840s PASS=1
+CRITICAL_525 seed=20260860 media=525 pieces=931 edges=356 missing=0 extra=0 NcFast=491 NcBrute=491 Fast=0.911s Brute=10.997s PASS=1
+CRITICAL_550 seed=20260942 media=550 pieces=951 edges=388 missing=0 extra=0 NcFast=447 NcBrute=447 Fast=0.885s Brute=11.683s PASS=1
+CRITICAL_600 seed=20260821 media=600 pieces=1057 edges=445 missing=0 extra=0 NcFast=467 NcBrute=467 Fast=1.090s Brute=14.692s PASS=1
+CRITICAL_650 seed=20260839 media=650 pieces=1140 edges=485 missing=0 extra=0 NcFast=350 NcBrute=350 Fast=1.158s Brute=16.466s PASS=1
+FULL_707 seed=20260937 media=707 pieces=1247 edges=614 missing=0 extra=0 NcFast=697 NcBrute=697 Fast=1.535s Brute=19.575s PASS=1
+FORMAL_MONTE_CARLO_GATE = PASS

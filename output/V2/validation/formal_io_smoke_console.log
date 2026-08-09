@@ -1,0 +1,9 @@
+ 
+要开始，请键入以下项之一: helpwin、helpdesk 或 demo。
+有关产品信息，请访问 www.mathworks.com。
+ 
+RESUME checkpoint=D:\HSMC2026\A_Q23_MATLAB\output\V2\validation\formal_resume_smoke\checkpoints\formal_checkpoint.mat completed=2/4
+Trial 3/4 Completed=3 Elapsed=1.825 MeanTrialTime=0.608397 ETA=0.608 FiniteNcCount=1 K354=0 K424=0 K495=0 K707=1
+Trial 4/4 Completed=4 Elapsed=3.332 MeanTrialTime=0.832884 ETA=0.000 FiniteNcCount=2 K354=0 K424=0 K495=0 K707=2
+    'Formal IO smoke resumed=1 primary=1 backup=1 csv=1 skipResume=1 bootstrapFiniteRate=0.200000 PASS=1'
+

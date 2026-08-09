@@ -1,0 +1,18 @@
+V1_REGRESSION_PASS=1
+SAP EDGE CASE 1 X_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 2 Y_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 3 Z_AABB_TOUCH fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 4 AXIS_61P8 fast=1 brute=1 expected=1 PASS=1
+SAP EDGE CASE 5 CYLINDER_GAP_1P8 fast=1 brute=1 expected=1 PASS=1
+SAP EDGE CASE 6 AABB_OVERLAP_NO_CONTACT fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 7 CAPSULE_FLAT_END_FALSE_POSITIVE fast=0 brute=0 expected=0 PASS=1
+SAP EDGE CASE 8 SLANTED_AABB_OVERLAP fast=0 brute=0 expected=0 PASS=1
+Bootstrap deterministic=1 retainedInf=1 finiteRate=0.530000 PASS=1
+Formal IO smoke resumed=1 primary=1 backup=1 csv=1 skipResume=1 bootstrapFiniteRate=0.200000 PASS=1
+CRITICAL_500 seed=20260832 media=500 pieces=882 edges=318 missing=0 extra=0 NcFast=432 NcBrute=432 Fast=0.723s Brute=9.840s PASS=1
+CRITICAL_525 seed=20260860 media=525 pieces=931 edges=356 missing=0 extra=0 NcFast=491 NcBrute=491 Fast=0.911s Brute=10.997s PASS=1
+CRITICAL_550 seed=20260942 media=550 pieces=951 edges=388 missing=0 extra=0 NcFast=447 NcBrute=447 Fast=0.885s Brute=11.683s PASS=1
+CRITICAL_600 seed=20260821 media=600 pieces=1057 edges=445 missing=0 extra=0 NcFast=467 NcBrute=467 Fast=1.090s Brute=14.692s PASS=1
+CRITICAL_650 seed=20260839 media=650 pieces=1140 edges=485 missing=0 extra=0 NcFast=350 NcBrute=350 Fast=1.158s Brute=16.466s PASS=1
+FULL_707 seed=20260937 media=707 pieces=1247 edges=614 missing=0 extra=0 NcFast=697 NcBrute=697 Fast=1.535s Brute=19.575s PASS=1
+FORMAL_MONTE_CARLO_GATE=PASS

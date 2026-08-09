@@ -1,0 +1,2 @@
+TotalTrials,N90,ActualPhi,ActualPhiPercent,ReportedPhiPercent,BootstrapSamples,BootstrapFiniteRate,N90_BootstrapMedian,N90_CI_Low,N90_CI_High,PhiPercent_BootstrapMedian,PhiPercent_CI_Low,PhiPercent_CI_High
+4,Inf,NaN,NaN,NaN,20,0.2,Inf,457.725,Inf,Inf,0.647093473814,Inf
