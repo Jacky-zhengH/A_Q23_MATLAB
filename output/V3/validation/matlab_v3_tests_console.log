@@ -1,0 +1,10 @@
+ 
+要开始，请键入以下项之一: helpwin、helpdesk 或 demo。
+有关产品信息，请访问 www.mathworks.com。
+ 
+RESUME V3 CHECKPOINT 3000/5000 source=D:\HSMC2026\A_Q23_MATLAB\output\V3\validation\migration_smoke\checkpoints\formal_checkpoint.mat
+RESUME checkpoint=D:\HSMC2026\A_Q23_MATLAB\output\V3\validation\resume_smoke\checkpoints\formal_checkpoint.mat completed=3002/3002
+V3 migration resumed=1 completed=3000 prefix=1 suffixEmpty=1 seedSequence=1 PASS=1
+V3 small resume completed=3002/3002 newSeeds=[30263810 30263811] PASS=1
+V3 paper outputs tables=1 convergence=1 figures=1 fontRole=SimSun discreteN90=1 PASS=1
+Q23 V3 TESTS PASSED=1

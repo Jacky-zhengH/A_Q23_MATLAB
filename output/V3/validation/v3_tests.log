@@ -1,0 +1,4 @@
+V3 migration resumed=1 completed=3000 prefix=1 suffixEmpty=1 seedSequence=1 PASS=1
+V3 small resume completed=3002/3002 newSeeds=[30263810 30263811] PASS=1
+V3 paper outputs tables=1 convergence=1 figures=1 fontRole=SimSun discreteN90=1 PASS=1
+Q23 V3 TESTS PASSED=1

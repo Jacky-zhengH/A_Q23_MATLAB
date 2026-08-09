@@ -1,0 +1,2 @@
+N90,ActualPhiPercent,ReportedPhiPercent,BootstrapMedian,N90_CI_Low,N90_CI_High,PhiBootstrapMedian,Phi_CI_Low,Phi_CI_High,BootstrapFiniteRate,BootstrapSamples
+607,0.858126033328,0.86,607,602,611,0.858126033328,0.851057449857,0.863780900105,1,100
