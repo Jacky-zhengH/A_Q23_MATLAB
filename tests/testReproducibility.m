@@ -1,0 +1,16 @@
+function [passed, lines] = testReproducibility(cfg)
+%TESTREPRODUCIBILITY Same seed must recreate Pieces, edges and Nc exactly.
+
+localCfg = cfg;
+localCfg.Nmax = 80;
+seed = cfg.BaseSeed + 900001;
+first = runSingleQ23Trial(seed, localCfg, false);
+second = runSingleQ23Trial(seed, localCfg, false);
+passed = isequal(first.Pieces.MediumID, second.Pieces.MediumID) && ...
+    isequal(first.Pieces.Start, second.Pieces.Start) && ...
+    isequal(first.Pieces.End, second.Pieces.End) && ...
+    isequal(first.GeometryEdges, second.GeometryEdges) && ...
+    isequal(first.Nc, second.Nc);
+lines = {sprintf('Reproducibility seed=%d pieces=%d edges=%d Nc=%g PASS=%d', ...
+    seed, first.PieceCount, first.TrueEdges, first.Nc, passed)};
+end

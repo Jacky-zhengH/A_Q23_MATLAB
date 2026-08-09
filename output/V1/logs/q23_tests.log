@@ -1,0 +1,57 @@
+--- Counts ---
+Q2 counts actual=[354 424 495 707] expected=[354 424 495 707] PASS=1
+--- IsotropicDirection ---
+Direction mean=[-0.00106558 0.0020385 5.87427e-05]
+Direction E[u^2]=[0.332641 0.334961 0.332398]
+Direction max norm error=2.22045e-16 PASS=1
+--- Boundary ---
+1-Piece sequence=NONE inside=1 length=5000 PASS=1
+2-Piece sequence=X inside=1 length=5000 PASS=1
+3-Piece sequence=X>Z inside=1 length=5000 PASS=1
+4-Piece sequence=X>Y>Z inside=1 length=5000 PASS=1
+Simultaneous XY sequence=XY_SIMULTANEOUS PASS=1
+Simultaneous XYZ sequence=XYZ_SIMULTANEOUS PASS=1
+--- SegmentDistance ---
+Segment case=1 d=0 expected=0 PASS=1
+Segment case=2 d=3 expected=3 PASS=1
+Segment case=3 d=2.2360679775 expected=2.2360679775 PASS=1
+Segment case=4 d=2.82842712475 expected=2.82842712475 PASS=1
+Segment case=5 d=0 expected=0 PASS=1
+--- GJK ---
+GJK side-side d=1 expected=1 iter=1 PASS=1
+GJK flat-end d=50 expected=50 iter=1 PASS=1
+GJK intersection d=0 expected=0 iter=2 PASS=1
+GJK crossing d=0 expected=0 iter=2 PASS=1
+GJK symmetry dAB=1 dBA=1 PASS=1
+GJK fixed near-contact d=0.896824227094 expected=0.896824227094 iter=10 converged=1 PASS=1
+--- IncrementalDSU ---
+Incremental DSU Nc=4 expected=4 PASS=1
+No hidden same-medium connection Nc=Inf PASS=1
+--- NestedMonotonicity ---
+Nested Y354<=Y424<=Y495<=Y707 PASS=1
+--- Wilson ---
+Wilson K=50 N=100 [0.4038298286 0.5961701714] PASS=1
+--- Reproducibility ---
+Reproducibility seed=21160810 pieces=145 edges=5 Nc=Inf PASS=1
+--- SpatialFastVsBrute ---
+Spatial sample=01 media=47 pieces=85 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=02 media=64 pieces=109 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=03 media=30 pieces=49 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=04 media=47 pieces=78 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=05 media=64 pieces=106 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=06 media=30 pieces=58 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=07 media=47 pieces=80 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=08 media=64 pieces=102 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=09 media=30 pieces=53 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=10 media=47 pieces=85 edges=3 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=11 media=64 pieces=109 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=12 media=30 pieces=60 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=13 media=47 pieces=85 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=14 media=64 pieces=115 edges=5 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=15 media=30 pieces=54 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=16 media=47 pieces=79 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=17 media=64 pieces=115 edges=6 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=18 media=30 pieces=50 edges=1 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=19 media=47 pieces=86 edges=2 missing=0 extra=0 NcMatch=1 PASS=1
+Spatial sample=20 media=64 pieces=113 edges=9 missing=0 extra=0 NcMatch=1 PASS=1
+Q23 ALL TESTS PASSED=1

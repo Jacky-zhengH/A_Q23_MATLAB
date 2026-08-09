@@ -1,0 +1,13 @@
+ 
+要开始，请键入以下项之一: helpwin、helpdesk 或 demo。
+有关产品信息，请访问 www.mathworks.com。
+ 
+trial=1 seed=20260810 PASS pairs=649
+trial=2 seed=20260811 PASS pairs=638
+trial=3 seed=20260812 PASS pairs=652
+trial=4 seed=20260813 PASS pairs=602
+trial=5 seed=20260814 PASS pairs=604
+trial=6 seed=20260815 PASS pairs=605
+trial=7 seed=20260816 PASS pairs=674
+trial=8 seed=20260817 PASS pairs=632
+trial=9 seed=20260818 PASS pairs=619

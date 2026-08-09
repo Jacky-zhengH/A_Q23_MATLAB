@@ -1,0 +1,28 @@
+ 
+要开始，请键入以下项之一: helpwin、helpdesk 或 demo。
+有关产品信息，请访问 www.mathworks.com。
+ 
+Starting serial Pilot: trials=200 Nmax=707
+Pilot progress 1/200 elapsed=1.876 s mean=1.876 s/trial
+Pilot progress 10/200 elapsed=16.064 s mean=1.606 s/trial
+Pilot progress 20/200 elapsed=31.374 s mean=1.569 s/trial
+Pilot progress 30/200 elapsed=46.679 s mean=1.556 s/trial
+Pilot progress 40/200 elapsed=62.405 s mean=1.560 s/trial
+Pilot progress 50/200 elapsed=78.345 s mean=1.567 s/trial
+Pilot progress 60/200 elapsed=94.297 s mean=1.572 s/trial
+Pilot progress 70/200 elapsed=111.266 s mean=1.590 s/trial
+Pilot progress 80/200 elapsed=127.262 s mean=1.591 s/trial
+Pilot progress 90/200 elapsed=143.298 s mean=1.592 s/trial
+Pilot progress 100/200 elapsed=157.982 s mean=1.580 s/trial
+Pilot progress 110/200 elapsed=173.151 s mean=1.574 s/trial
+Pilot progress 120/200 elapsed=188.070 s mean=1.567 s/trial
+Pilot progress 130/200 elapsed=203.002 s mean=1.562 s/trial
+Pilot progress 140/200 elapsed=217.659 s mean=1.555 s/trial
+Pilot progress 150/200 elapsed=232.595 s mean=1.551 s/trial
+Pilot progress 160/200 elapsed=247.537 s mean=1.547 s/trial
+Pilot progress 170/200 elapsed=262.410 s mean=1.544 s/trial
+Pilot progress 180/200 elapsed=277.562 s mean=1.542 s/trial
+Pilot progress 190/200 elapsed=292.779 s mean=1.541 s/trial
+Pilot progress 200/200 elapsed=308.553 s mean=1.543 s/trial
+Pilot wall time 308.568667 s; mean Trial 1.542022 s
+Q23 V1 COMPLETE
